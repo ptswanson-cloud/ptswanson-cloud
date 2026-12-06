@@ -17,7 +17,7 @@ Included on that site:
 - **[The Flower Table](https://flower-table.pages.dev/)** — 100 North American garden flowers and wildflowers, same learn-and-check pattern. Built with Grok Bot.
 - **[Piano Play-Along](https://piano-play-along-9sf.pages.dev/)** — 41 practice tracks with a four-click count-in and variable playback speed. Built with Grok Bot.
 - **[Don't Say It!](https://floatingshores.pages.dev/dont-say-it)** — a forbidden-word clue game for a group at one screen. Built with Grok Bot.
-- **[Flashcard Games](https://floatingshores.pages.dev/flashcard-games)** — 60+ picture-card games (flowers, founders, countries, close-ups, holidays, and more). Built with Grok Bot.
+- **[Flashcard Games](https://floatingshores.pages.dev/flashcard-games)** (67 games): a big library of picture-card games covering flowers, founders, countries, close-ups, holidays, emotions, opposites, and more. Each one is its own deployed app. Built with Grok Bot.
 
 ### [Ready for Bed](https://getreadyforbed.com/)
 A personalized bedtime-story series, emailed every night, starring the parent's child. Stories are written to be read aloud (currently tuned for 3-year-olds), and each night ends with a choice that carries into the next story. Now in beta. Built with Grok Bot.
