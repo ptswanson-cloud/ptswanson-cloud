@@ -5,7 +5,7 @@ I build consumer products and family learning apps with [Grok Bot](https://grok.
 ## Projects
 
 ### [Floating Shores](https://floatingshores.pages.dev/)
-A public hub of homeschool apps and games for our family, all playable in the browser. Built with Grok Bot.
+A free collection of browser-based learning apps and games for kids and families: math-fact drills, music note reading, Greek and Latin word roots, flower identification, piano practice, a group word game, and 60+ picture-flashcard games. Built with Grok Bot.
 
 Live: [floatingshores.pages.dev](https://floatingshores.pages.dev/)
 
