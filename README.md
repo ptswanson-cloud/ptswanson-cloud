@@ -1,6 +1,6 @@
 # Peter Swanson
 
-I use Grok Bot to ship real software at volume: 70+ live family learning apps, consumer products, and tools I actually run.
+I'm a mechanical engineer, not a software developer. Grok opened software up to me: I don't really know how to code, but I know the end result I want, and I talk it through with Grok until it exists. Some of what I build is useful to my family right away. Some of it is projects I hope will be useful to other people and bring in revenue.
 
 I'm [adusseus](https://x.com/adusseus) on X.
 
